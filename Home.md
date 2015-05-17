@@ -1,5 +1,5 @@
 Wiki Contents:
 
-[[Installation]]
-[[Scheduler]]
+*[[Installation]]
+*[[Scheduler]]
 
