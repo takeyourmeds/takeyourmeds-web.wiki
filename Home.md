@@ -1,1 +1,5 @@
-Welcome to the reminder wiki!
+Wiki Contents:
+
+[[Installation]]
+[[Scheduler]]
+
