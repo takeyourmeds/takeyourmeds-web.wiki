@@ -1,5 +1,5 @@
 The scheduler accepts new scheduled calls/SMS via a JSON object:
-`
+```
 var = {
       'message': 'lorem',
       'telnumber': '123',
@@ -9,4 +9,4 @@ var = {
           '45 8 * * *',
           ]
       }
-`
+```
