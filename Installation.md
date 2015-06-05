@@ -1,9 +1,14 @@
-## Installation
+## Installation locally
 
 * `git clone` this repository to a folder on your server
-* [deploy Django app]
 * [setup Twilio]
-* Install redis
+* [deploy Django app]
+** Set up a Python virtualenv (for me, virtualenv <name>; source <name>/bin/activate
+** pip install -r requirements.txt
+** Install redis (I got 3.0.1) and start (./src/redis-server) -- I assume I should use the one from requirements.txt but can't find it???
+** Start celery (celery -A nhs_reminder\ worker -l info)
+** python manage.py runserver localhost:8080 (or wherever)
+** Load in browser and admire!
 
 ## Configuration
 
