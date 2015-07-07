@@ -20,6 +20,7 @@ If you visit your [Account Settings](https://www.twilio.com/user/account/setting
 * Install redis (I downloaded v3.0.1 to Documents/redis-3.0.1) and start the server(./src/redis-server) 
 ** [I assume I should use the one from requirements.txt but can't find it on my machine???]
 * Be in the virtual environment, and start celery (celery -A nhs_reminder worker -l info)
+* python manage.py migrate
 * python manage.py runserver localhost:8080 (or wherever)
 * Load in browser and admire!
 
