@@ -17,11 +17,9 @@ If you visit your [Account Settings](https://www.twilio.com/user/account/setting
 ### Deploy Django app
 * Set up and run Python virtualenv (virtualenv my-env; source my-env/bin/activate
 * pip install -r requirements.txt
-* Install redis (I downloaded v3.0.1 to Documents/redis-3.0.1) and start the server(./src/redis-server) 
-** [I assume I should use the one from requirements.txt but can't find it on my machine???]
-* Be in the virtual environment, and start celery (celery -A nhs_reminder worker -l info)
-* python manage.py migrate
-* python manage.py runserver localhost:8080 (or wherever)
+* Be in the virtual environment
+* python takeyourmeds/manage.py migrate
+* python takeyourmeds/manage.py runserver localhost:8080 (or wherever)
 * Load in browser and admire!
 
 ## Configuration
